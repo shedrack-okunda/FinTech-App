@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+	/* Define brand colors */
+	--color-brand-primary: #1e3a8a;
+	--color-brand-secondary: #0d9488;
+
+	/* Define semantic feedback colors */
+	--color-feedback-success: #10b981;
+	--color-feedback-error: #ef4444;
+	--color-feedback-warning: #f59e0b;
+}
+
+/* Base resets if you need them */
+body {
+	background-color: var(--color-gray-50);
+	color: var(--color-gray-900);
+	font-family: sans-serif;
+}
